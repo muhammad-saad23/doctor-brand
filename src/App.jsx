@@ -7,6 +7,7 @@ import Experience from './components/Experience';
 import Reviews from './components/Reviews';
 import Footer from './components/Footer';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
+import ClinicChatbot from './components/ClinicChatbot';
 
 function App() {
   const [loading, setLoading] = useState(true);
@@ -73,7 +74,8 @@ function App() {
 
       {/* 6. Footer & Fixed Elements */}
       <Footer />
-      <FloatingWhatsApp />
+      <ClinicChatbot />
+      {/* <FloatingWhatsApp /> */}
     </div>
   );
 }
